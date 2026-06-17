@@ -1,0 +1,1553 @@
+﻿<!DOCTYPE html>
+<html lang="zxx">
+
+
+
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="dev_raj">
+    <!-- SEO Meta Title & Description -->
+    <!--<title>Top IT Consulting Company | Cybersecurity, Data Analytics & Web Design</title>-->
+    <meta name="description"
+        content="Crescent Moon Consulting Services delivers expert IT consulting in cybersecurity, data analytics, and web design. Boost your business with tailored digital solutions.">
+
+    <!-- ======== Page title ============ -->
+    <title>Crescent Moon Consulting Services</title>
+    <!-- ========== Favicon Icon ========== -->
+    <link rel="shortcut icon" href="assets/img/favics.png">
+    <!-- ===========  All Stylesheet ================= -->
+    <link rel="stylesheet" href="assets/css/icons.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        .swiper-button-next,
+        .swiper-button-prev {
+            position: absolute;
+            top: var(--swiper-navigation-top-offset, 50%);
+            width: calc(var(--swiper-navigation-size)/ 44 * 27);
+            /* height: var(--swiper-navigation-size); */
+            margin-top: calc(0px - (var(--swiper-navigation-size)/ 2));
+            color: #000000;
+            background: white;
+            padding: 23px;
+
+        }
+
+
+        .hidden-content {
+            display: none;
+        }
+
+        .read-more-btn {
+            cursor: pointer;
+            color: #fff;
+            background: #67bae1;
+            padding: 8px 15px;
+            border: none;
+            margin-top: 10px;
+            display: inline-block;
+            width: 100%;
+            transition: background 0.3s ease;
+        }
+
+        .read-more-btn:hover {
+            background: #362c8e;
+        }
+
+        .padd {
+            padding: 20px;
+        }
+
+        .imgs {
+
+            width: 75%;
+
+        }
+
+        h4.title.color-secondary {
+            font-size: 22px;
+        }
+
+        .career-opportunity {
+            background: #f7f8fc;
+            padding: 100px 30px;
+            font-family: 'Poppins', sans-serif;
+            margin-bottom: 80px;
+        }
+
+        .career-heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .career-heading h1 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #2d2d2d;
+            margin: 0;
+            position: relative;
+        }
+
+        .career-heading h1::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: #67b8e1;
+            margin: 12px auto 0;
+            border-radius: 3px;
+        }
+
+        .career-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1100px;
+            margin: auto;
+            gap: 50px;
+        }
+
+        .career-left {
+            flex: 1;
+            min-width: 320px;
+        }
+
+        .career-left h2 {
+            font-size: 32px;
+            color: #04213F;
+            margin-bottom: 15px;
+        }
+
+        .career-left p {
+            font-size: 18px;
+            color: #444;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .skills-box h4 {
+            margin-bottom: 12px;
+            font-size: 19px;
+            color: #2c2c2c;
+        }
+
+        .career-features {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 25px 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .career-features li {
+            font-size: 15px;
+            background: #fff;
+            padding: 10px 15px;
+            border-left: 5px solid #67c9e1;
+            border-radius: 8px;
+            color: #333;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s;
+        }
+
+        .career-features li:hover {
+            transform: translateY(-2px);
+        }
+
+        .career-cert {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .apply-now-btn {
+            background: #67c2e1;
+            color: #fff;
+            padding: 10px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        .apply-now-btn:hover {
+            background: #362c8e;
+            transform: translateY(-1px);
+        }
+
+        .career-right {
+            flex: 1;
+            min-width: 320px;
+            text-align: center;
+        }
+
+        .career-right img {
+            max-width: 100%;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        @media (max-width: 768px) {
+            .career-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .career-left,
+            .career-right {
+                max-width: 100%;
+            }
+
+            .career-features {
+                justify-content: center;
+            }
+        }
+
+        .webmail-btn {
+            background-color: #67c0e1;
+            color: #fff;
+            padding: 9px 36px;
+            font-size: 15px;
+            font-weight: 500;
+            border: none;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+            cursor: pointer;
+        }
+
+        .webmail-btn:hover {
+            background-color: #362c8e;
+        }
+
+        .head-lg {
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .head-lg {
+                width: 55% !important;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .head-lg {
+                width: 85% !important;
+            }
+        }
+
+
+        .slick-list .slick-track .slick-slide {
+            height: initial;
+            /*padding-left: 15px;*/
+            /*padding-right: 15px;*/
+            /*vertical-align: middle;*/
+            float: left !important;
+            /*display: table-cell !important;*/
+        }
+
+        @media (max-width: 768px) {
+            .slick-list .slick-track .slick-slide {
+                float: left !important;
+
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sub-title {
+                font-size: 14px !important;
+            }
+
+            .title {
+                font-size: 22px !important;
+            }
+
+
+
+            .banner-slider__wrapper:after {
+                width: 400px;
+                height: 397px;
+                bottom: -270px;
+                left: calc(50% - 199px);
+            }
+
+
+            .career-opportunity {
+
+                margin-bottom: 56px !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="body-wrapper">
+
+    <!-- preloader start -->
+    <div id="preloader">
+        <div class="preloader-close">x</div>
+        <div class="sk-three-bounce">
+            <div class="sk-child sk-bounce1"></div>
+            <div class="sk-child sk-bounce2"></div>
+            <div class="sk-child sk-bounce3"></div>
+        </div>
+    </div>
+    <!-- preloader start -->
+
+    <!-- header end -->
+    <header class="header header-1 transparent header-2">
+        <div class="top-header d-none d-xl-block">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-3">
+                        <div class="header-logo">
+                            <div class="logo">
+                                <a href="index.html">
+                                    <img src="assets/img/crecent_final_lg.jpg" alt="logo" class="head-lg">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-9">
+                        <div class="header-right-socail d-flex justify-content-end align-items-center">
+                            <a href="tel:+91 7397178223" class="header-contact d-none d-md-flex align-items-center">
+                                <div class="icon color-yellow">
+                                    <i class="icon-phone"></i>
+                                </div>
+                                <div class="text">
+                                    <!--<span class="mb-2 d-block fw-normal color-white">Call Us Today</span>-->
+                                    <h5 class="fw-600 color-white">+91 7397178223</h5>
+                                </div>
+                            </a>
+
+                            <a href="mailto:ravindran.p@crescentmoon.ai"
+                                class="header-contact d-none d-md-flex align-items-center">
+                                <div class="icon color-yellow">
+                                    <i class="icon-email"></i>
+                                </div>
+                                <div class="text">
+                                    <!--<span class="mb-2 d-block fw-normal color-white">E-mail Us</span>-->
+                                    <h5 class="fw-600 color-white">ravindran.p@crescentmoon.ai</h5>
+                                </div>
+                            </a>
+
+
+
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-header-wraper">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="d-flex align-items-center justify-content-between border-top">
+                            <div class="header-logo d-block d-xl-none">
+                                <div class="logo">
+                                    <a href="index.html">
+                                        <img src="assets/img/crecent_final_lg.jpg" alt="logo" class="head-lg">
+                                    </a>
+                                </div>
+                            </div>
+
+
+                            <div class="header-menu d-none d-xl-block">
+                                <div class="main-menu">
+                                    <ul>
+                                        <li>
+                                            <a href="#home">Home</a>
+
+                                        </li>
+                                        <li>
+                                            <a href="#about">About Us</a>
+
+
+                                        </li>
+                                        <li>
+                                            <a href="#services">Services</a>
+
+
+                                        </li>
+                                        <li>
+                                            <a href="#faq">FAQ's</a>
+                                        </li>
+                                        <li>
+                                            <a href="#career">Career</a>
+                                        </li>
+
+                                        <li>
+                                            <a href="#contact">Contact Us</a>
+
+
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="header-right d-flex align-items-center">
+
+
+                                <div class="horizontal-bar"></div>
+
+
+
+                                <div class="mobile-nav-bar d-block ml-3 ml-sm-5 d-xl-none">
+                                    <div class="mobile-nav-wrap">
+                                        <div id="hamburger">
+                                            <i class="fal fa-bars"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- mobile menu - responsive menu  -->
+    <div class="mobile-nav mobile-nav-yellow">
+        <button type="button" class="close-nav">
+            <i class="fal fa-times-circle"></i>
+        </button>
+
+        <nav class="sidebar-nav">
+            <div class="navigation">
+                <div class="consulter-mobile-nav">
+                    <ul>
+                        <li>
+                            <a href="index.html">Home</a>
+
+                        </li>
+                        <li>
+                            <a href="#about">About Us</a>
+
+
+                        </li>
+                        <li>
+                            <a href="#services">Services</a>
+
+
+                        </li>
+                        <li>
+                            <a href="#faq">FAQ's</a>
+                        </li>
+                        <li>
+                            <a href="#career">Career</a>
+                        </li>
+                        <li>
+                            <a href="#contact">Contact Us</a>
+
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-nav__bottom mt-20">
+                    <div class="sidebar-nav__bottom-contact-infos mb-20">
+                        <!--<h6 class="color-black mb-5">Contact Info</h6>-->
+
+                        <ul>
+                            <li><a><i class="fal fa-clock"></i> Mon - Sat / 9.30 AM to 6.30 PM</a></li>
+                            <li><a href="mailto:ravindran.p@crescentmoon.ai"><i
+                                        class="icon-email"></i>ravindran.p@crescentmoon.ai</a></li>
+                            <li>
+                                <a class="header-contact d-flex align-items-center">
+                                    <div class="icon">
+                                        <i class="icon-call"></i>
+                                        <!-- <img src="assets/img/icon/phone-1.svg" alt=""> -->
+                                    </div>
+                                    <div class="text">
+                                        <span class="font-la  d-block fw-500">Contact</span>
+                                        <h5 class="fw-500">+91 7397178223</h5>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+
+                </div>
+            </div>
+        </nav>
+    </div>
+
+
+
+
+
+    <div class="offcanvas-overlay"></div>
+    <!-- offcanvas-overlay -->
+    <!-- header end -->
+
+    <!-- banner slider start -->
+    <section class="banner-slider__wrapper pt-0 pb-0 overflow-hidden" id="home">
+        <!--<div class="slider-controls">-->
+        <!--    <div class="banner-slider-arrows d-flex flex-column"></div>-->
+        <!--</div>-->
+
+        <div class="banner-slider overflow-hidden">
+            <div class="slider-item" style="background-image: url(assets/img/moonab.jpg);">
+                <!--<div class="number" data-animation="fadeInUp" data-delay="0.6s">01</div>-->
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="banner__content text-center">
+                                <h6 class="sub-title color-white mb-15 mb-sm-15 mb-xs-10" data-animation="fadeInUp"
+                                    data-delay="0.5s"><span>Guiding Your Success</span> with Expert Consulting</h6>
+                                <h1 class="title color-white mb-sm-30 mb-xs-20 mb-40" data-animation="fadeInUp"
+                                    data-delay="1s">Empowering Businesses with Strategic Insights</h1>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item" style="background-image: url(assets/img/mus.jpg);">
+                <!--<div class="number" data-animation="fadeInUp" data-delay="0.6s">02</div>-->
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="banner__content text-center">
+                                <h6 class="sub-title color-white mb-15 mb-sm-15 mb-xs-10" data-animation="fadeInUp"
+                                    data-delay="0.5s"><span>Innovative Solutions</span> for a Digital Future</h6>
+                                <h1 class="title color-white mb-sm-30 mb-xs-20 mb-40" data-animation="fadeInUp"
+                                    data-delay="1s">Transforming Challenges into Opportunities</h1>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-item" style="background-image: url(assets/img/lap.jpg);">
+                <!--<div class="number" data-animation="fadeInUp" data-delay="0.6s">03</div>-->
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="banner__content text-center">
+                                <h6 class="sub-title color-white mb-15 mb-sm-15 mb-xs-10" data-animation="fadeInUp"
+                                    data-delay="0.5s"><span>Trusted Advisors</span> for Your Business Growth</h6>
+                                <h1 class="title color-white mb-sm-30 mb-xs-20 mb-40" data-animation="fadeInUp"
+                                    data-delay="1s">Shaping the Future with Smart Strategies</h1>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- banner slider end -->
+
+    <!-- about-us start -->
+    <section class="about-us pb-xs-80 pt-xs-80 pt-sm-100 pb-sm-100 pt-md-100 pb-md-100 pt-120  overflow-hidden"
+        id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6">
+                    <div class="about-us__content  mb-lg-60 mb-md-50 mb-sm-40 mb-xs-30 wow fadeInUp"
+                        data-wow-delay=".3s">
+                        <span class="sub-title fw-500 color-yellow text-uppercase mb-sm-10 mb-xs-5 mb-15 d-block"><img
+                                src="assets/img/team-details/badge-line-yellow.svg" class="img-fluid mr-10" alt="">
+                            About Us</span>
+                        <h2 class="color-pd_black mb-20 mb-sm-15 mb-xs-10">We Create a Culture That Inspires Us To Work
+                            Smart Together</h2>
+
+                        <div class="description font-la mb-50 mb-sm-40 mb-xs-30">
+                            <p>Welcome to Crescent Moon Consulting Services, where innovation meets excellence in IT
+                                solutions. As a dynamic software start-up, we are committed to empowering businesses
+                                with cutting-edge strategies and technologies that drive growth and transformation. With
+                                a passion for solving complex challenges, our team of experts delivers tailored
+                                solutions across diverse domains to meet your unique needs. Together, letâs venture on
+                                a journey to redefine possibilities in the digital age. We are thrilled to have you with
+                                us as we shape the future of technology.</p>
+                        </div>
+
+                        <div
+                            class="circle-chart__wrapper d-flex flex-wrap justify-content-between mb-60 mb-md-50 mb-sm-40 mb-xs-30">
+                            <div class="circle-chart__item d-flex align-items-center">
+                                <div class="chart-wrapper">
+                                    <div class="chart" data-percent="87" data-scale-color="#e1be67">87%</div>
+                                </div>
+                                <h6 class="title color-secondary">Digital Consultancy</h6>
+                            </div>
+
+                            <div class="circle-chart__item d-flex align-items-center">
+                                <div class="chart-wrapper">
+                                    <div class="chart" data-percent="79" data-scale-color="#e1be67">79%</div>
+                                </div>
+                                <h6 class="title color-secondary">Business Consulting</h6>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <div class="col-xl-6">
+                    <div class="about-us__media d-flex align-content-center justify-content-center align-items-center wow fadeInUp"
+                        data-wow-delay=".5s">
+                        <div class="media">
+                            <img src="assets/img/pic1.png" class="img-fluid" alt="">
+                        </div>
+
+                        <div class="expert-team expert-team-one text-center"
+                            style="background-image: url(assets/img/home-2/expert-team-1.png)">
+                            <div class="number color-white mb-10 mb-xs-5 fw-600"><span>20</span>+</div>
+                            <h6 class="title font-la color-white">Expert Team Members</h6>
+                        </div>
+
+                        <div class="expert-team expert-team-two text-center"
+                            style="background-image: url(assets/img/home-2/expert-team-2.png)">
+                            <div class="number color-white mb-10 mb-xs-5 fw-600"><span></span></div>
+                            <h4 class="title font-la color-white"
+                                style="font-size: 23px; white-space: nowrap; margin-left: 0px !important; margin-right: 0px !important; max-width: 400px !important;">
+                                Ravindran Padmanaban</h4>
+                            <h6 class="title font-la color-white" style="font-size: 15px;"> CEO & FOUNDER </h6>
+                        </div>
+
+                        <!-- <div class="expert-team expert-team-three text-center" style="background-image: url(assets/img/home-2/expert-team-3.png)">
+                            <div class="number color-white mb-10 mb-xs-5 fw-600"><span>10</span>+</div>
+                            <h6 class="title font-la color-white">Years Experiance Our Company</h6>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- about-us end -->
+
+    <!-- our-provide start -->
+    <section class="similar-work services-work bg-dark_white pb-80 pt-80 overflow-hidden" id="services">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="employee-friendly__content mb-65 text-center">
+                        <span class="sub-title fw-500 color-yellow text-uppercase mb-15 d-block">
+                            <img src="assets/img/team-details/badge-line-yellow.svg" class="img-fluid mr-10" alt="">
+                            Services
+                        </span>
+                        <h2 class="title color-d_black">Our Expertise</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper services-slider">
+                <div class="swiper-wrapper">
+
+
+                    <!-- Cybersecurity Services -->
+                    <div class="swiper-slide similar-work__item">
+                        <div class="top d-flex align-items-center">
+                            <div class="icon color-white text-center bg-yellow"><i class="fas fa-shield-alt"></i></div>
+                            <h4 class="title color-secondary"><a href="#">Cyber Security & Risk Management </a></h4>
+                        </div>
+                        <div class="bottom">
+                            <div class="media overflow-hidden"><img src="assets/img/cyber.jpg"
+                                    alt="Cyber Security Services"></div>
+                            <div class="text pt-30 pa">Protect your digital assets with our advanced cyber security
+                                solutions. From proactive threat detection to comprehensive risk mitigation strategies,
+                                we ensure your business remains secure in an ever-evolving digital landscape.</div>
+
+                            <div class="hidden-content">
+
+                                <ul class="padd">
+                                    <li><strong>AI-Powered Threat Detection:</strong> Leverage AI for real-time threat
+                                        detection.</li>
+                                    <li><strong>Comprehensive Security Tools:</strong> Implement firewalls, intrusion
+                                        detection systems, encryption, and MFA.</li>
+                                    <li><strong>Endpoint Protection & Response (EPP/EDR):</strong> Integrate proactive
+                                        endpoint protection with advanced threat response.</li>
+                                    <li><strong>Zero Trust Architecture:</strong> Adopt Zero Trust principles to secure
+                                        remote access.</li>
+                                </ul>
+                            </div>
+
+                            <button class="read-more-btn" onclick="toggleContent(this)">Read More</button>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Software Development & Integration -->
+                    <div class="swiper-slide similar-work__item">
+                        <div class="top d-flex align-items-center">
+                            <div class="icon color-white text-center bg-yellow"><i class="fas fa-code-branch"></i>
+                            </div>
+                            <h4 class="title color-secondary"><a href="#">Software Development & Integration</a></h4>
+                        </div>
+                        <div class="bottom">
+                            <div class="media overflow-hidden"><img src="assets/img/webde.jpg"
+                                    alt="software Development"></div>
+                            <div class="text pt-30 pa">Transform your ideas into reality with our custom software
+                                development services. We also seamlessly integrate systems effortlessly to enhance
+                                functionality, streamline processes, and boost overall operational efficiency.</div>
+                            <div class="hidden-content">
+                                <ul class="padd">
+                                    <li><strong>Tailored Solutions:</strong> Develop software applications that meet
+                                        your unique business needs</li>
+                                    <li><strong>Agile Methodologies:</strong> Use agile development practices for
+                                        flexibility and timely delivery.</li>
+                                    <li><strong>Innovative Technologies:</strong> Leverage cloud computing, AI, and
+                                        block chain to create innovative solutions.</li>
+                                    <li><strong>User-Centric Design:</strong>Focus on user experience (UX) and user
+                                        interface (UI) design for intuitive applications.</li>
+                                </ul>
+
+
+                            </div>
+                            <button class="read-more-btn" onclick="toggleContent(this)">Read More</button>
+                        </div>
+                    </div>
+
+
+                    <!-- IT Infrastructure & Network Solutions -->
+                    <!--<div class="swiper-slide similar-work__item">-->
+                    <!--    <div class="top d-flex align-items-center">-->
+                    <!--        <div class="icon color-white text-center bg-yellow"><i class="fas fa-server"></i></div>-->
+                    <!--        <h4 class="title color-secondary"><a href="#">IT Infrastructure & Network Solutions</a></h4>-->
+                    <!--    </div>-->
+                    <!--    <div class="bottom">-->
+                    <!--        <div class="media overflow-hidden"><img src="assets/img/itinfo.jpg" alt="IT Infrastructure & Network Solutions"></div>-->
+                    <!--        <div class="text pt-30 pa">Build a resilient IT foundation with our infrastructure and network solutions. We ensure reliability, scalability, and efficiency in every aspect of your IT operations, empowering your business to thrive in a connected world.</div>-->
+                    <!--        <div class="hidden-content">-->
+                    <!--        <ul class="padd">-->
+                    <!--            <li><strong>Comprehensive IT Management:</strong> Monitor and manage hardware, software, and network resources for optimal performance.</li>-->
+                    <!--            <li><strong>Cloud-Based Infrastructure:</strong>Leverage Infrastructure-as-a-Service (IaaS) for scalable, cost-effective solutions.</li>-->
+                    <!--            <li><strong>Automation & Optimization:</strong>: Use tools like Infrastructure as Code (IaC) to automate configuration and streamline deployments.</li>-->
+                    <!--            <li><strong>Enhanced Security:</strong>Implement robust encryption protocols, multi-factor authentication (MFA), and intrusion detection systems.</li>-->
+                    <!--        </ul>-->
+                    <!--        </div>-->
+                    <!--        <button class="read-more-btn" onclick="toggleContent(this)">Read More</button>-->
+
+                    <!--    </div>-->
+                    <!--</div>-->
+
+
+
+                    <!-- Data & Analytics -->
+                    <div class="swiper-slide similar-work__item">
+                        <div class="top d-flex align-items-center">
+                            <div class="icon color-white text-center bg-yellow"><i class="fas fa-chart-line"></i></div>
+                            <h4 class="title color-secondary"><a href="#">Data & Analytics</a></h4>
+
+                        </div>
+                        <div class="bottom">
+                            <div class="media overflow-hidden"><img src="assets/img/datanaly.jpg"
+                                    alt="Data & Analytics"></div>
+                            <div class="text pt-30 pa">Leverage the power of data with our advanced analytics solutions.
+                                We turn raw information into meaningful, actionable insights that drive smarter
+                                decisions, measurable results, and sustainable business growth.</div>
+                            <div class="hidden-content">
+                                <ul class="padd">
+                                    <li><strong>Data Integration:</strong> Combine data from diverse sources into a
+                                        unified platform.</li>
+                                    <li><strong>Predictive Analytics:</strong>Use machine learning and statistical
+                                        models to forecast trends and identify opportunities.</li>
+                                    <li><strong>Business Intelligence (BI) :</strong>:Develop interactive dashboards and
+                                        reports for real-time insights.</li>
+                                    <li><strong>Big Data Analytics:</strong>: Analyze large datasets to uncover hidden
+                                        patterns and insights.</li>
+                                </ul>
+
+
+                            </div>
+                            <button class="read-more-btn" onclick="toggleContent(this)">Read More</button>
+                        </div>
+                    </div>
+
+
+
+
+
+
+                    <!-- IT Support & Managed Services -->
+                    <!--                    <div class="swiper-slide similar-work__item">-->
+                    <!--                        <div class="top d-flex align-items-center">-->
+                    <!--                         <div class="icon color-white text-center bg-yellow"><i class="fas fa-headset"></i></div>-->
+                    <!--<h4 class="title color-secondary"><a href="#">IT Support & Managed Services</a></h4>-->
+
+                    <!--                        </div>-->
+                    <!--                        <div class="bottom">-->
+                    <!--                            <div class="media overflow-hidden"><img src="assets/img/itsupport.jpg" alt="IT Support & Managed Services"></div>-->
+                    <!--                            <div class="text pt-30 pa">Focus on your core business while we manage your IT environment. Our proactive support ensures minimal downtime, optimal performance, and peace of mind, allowing you to concentrate on what matters mostâdriving business success.</div>-->
+                    <!--                        </div>-->
+                    <!--                        <div class="hidden-content">-->
+                    <!--                        <ul class="padd">-->
+                    <!--                            <li><strong>24/7 Monitoring:</strong>Continuously monitor systems for potential issues.</li>-->
+                    <!--                            <li><strong>Predictive Maintenance:</strong>Use advanced tools to predict hardware failures and software vulnerabilities.</li>-->
+                    <!--                            <li><strong>Help Desk Support :</strong>Provide immediate assistance via phone, email, or chat for any IT-related issues.</li>-->
+                    <!--                            <li><strong>Managed Security Services:</strong>Implement robust security measures, including threat detection and incident response.</li>-->
+                    <!--                        </ul>-->
+                    <!--                        </div>-->
+                    <!--                        <button class="read-more-btn" onclick="toggleContent(this)">Read More</button>-->
+                    <!--                    </div>-->
+
+
+                    <!-- Mobile Application Developmenty -->
+                    <div class="swiper-slide similar-work__item">
+                        <div class="top d-flex align-items-center">
+                            <div class="icon color-white text-center bg-yellow"><i class="fas fa-mobile-alt"></i></div>
+                            <h4 class="title color-secondary"><a href="#">Mobile Application Development</a></h4>
+
+                        </div>
+                        <div class="bottom">
+                            <div class="media overflow-hidden"><img src="assets/img/appmob.jpg"
+                                    alt="Mobile Application Development"></div>
+                            <div class="text pt-30 pa">Create user-friendly mobile applications that combine
+                                functionality with robust security. Our apps are thoughtfully designed to enhance
+                                customer engagement, streamline business operations, and drive sustainable growth in a
+                                mobile-first world.</div>
+                        </div>
+
+                        <div class="hidden-content">
+                            <ul class="padd">
+                                <li><strong>Custom Mobile App Development:</strong>Design apps for Android, iOS, or
+                                    cross-platform environments.</li>
+                                <li><strong>Intuitive UI/UX Design:</strong>Focus on creating visually appealing and
+                                    user-friendly interfaces.</li>
+                                <li><strong>Scalable Architecture:</strong>Develop apps that grow with your business.
+                                </li>
+                                <li><strong>Security Integration:</strong>Implement robust security features such as
+                                    encryption and multi-factor authentication.</li>
+                            </ul>
+                        </div>
+                        <button class="read-more-btn" onclick="toggleContent(this)">Read More</button>
+                    </div>
+                    <!-- Web Designing and Hosting -->
+                    <div class="swiper-slide similar-work__item">
+                        <div class="top d-flex align-items-center">
+                            <div class="icon color-white text-center bg-yellow"><i class="fas fa-globe"></i></div>
+                            <h4 class="title color-secondary"><a href="#">Web Designing and Hosting</a></h4>
+
+                        </div>
+                        <div class="bottom">
+                            <div class="media overflow-hidden"><img src="assets/img/webdes.jpg"
+                                    alt="Web Designing and Hosting"></div>
+                            <div class="text pt-30 pa">Ensure a seamless online presence with our web designing and
+                                hosting services. We offer reliable, scalable, and secure web hosting solutions tailored
+                                to meet the needs of businesses of all sizes, ensuring high uptime, fast loading speeds,
+                                and security .</div>
+                        </div>
+
+                        <div class="hidden-content">
+                            <ul class="padd">
+                                <li><strong>Custom Design Solutions:</strong>Create visually appealing, user-friendly
+                                    websites</li>
+                                <li><strong>Responsive Design:</strong>Ensure optimal performance across all devices.
+                                </li>
+                                <li><strong>SEO-Friendly Structure:</strong>Build websites with search engine
+                                    optimization (SEO) in mind.</li>
+                                <li><strong>High Uptime Guarantee:</strong>Achieve 99.9% or higher uptime for continuous
+                                    accessibility.</li>
+                            </ul>
+                        </div>
+                        <button class="read-more-btn" onclick="toggleContent(this)">Read More</button>
+                    </div>
+
+
+                    <!-- Artificial Intelligence-->
+                    <div class="swiper-slide similar-work__item">
+                        <div class="top d-flex align-items-center">
+                            <div class="icon color-white text-center bg-yellow"><i class="fas fa-brain"></i></div>
+                            <h4 class="title color-secondary"><a href="#">Artificial Intelligence</a></h4>
+
+                        </div>
+                        <div class="bottom">
+                            <div class="media overflow-hidden"><img src="assets/img/thumb.png"
+                                    alt="Artificial Intelligence"></div>
+                            <div class="text pt-30 pa">Crescent Moon Consulting Services (CMCS) is a forward-thinking
+                                technology consulting firm delivering intelligent, secure, and scalable digital
+                                solutions. Specializing in Artificial Intelligence, Cybersecurity, Web & App
+                                Development, and Integration,</div>
+                        </div>
+
+                        <div class="hidden-content">
+                            <ul class="padd">
+                                <li>CMCS helps organizations modernize operations and stay competitive in today's
+                                    rapidly evolving digital landscape.</li>
+                                <li><strong>1.What should businesses look for when choosing a technology consulting
+                                        partner?</strong> Businesses should choose a technology consulting partner
+                                    withproven expertise, strong security practices, and industry experience.They should
+                                    also value clear communication, scalability, and reliable long-term support.</li>
+                                <li><strong>2.How can Artificial Intelligence improve business productivity and
+                                        decision-making?</strong> Artificial Intelligence improves business productivity
+                                    by automating repetitive tasks, reducing errors, and optimizing workflows. It
+                                    enhances decision-making by analyzing large volumes of data, identifying patterns,
+                                    and providing accurate, real-time insights, enabling businesses to make faster and
+                                    smarter decisions.</li>
+                                <li><strong>3.How can organizations adopt Artificial Intelligence without disrupting
+                                        existing operations?</strong> Organizations can adopt Artificial Intelligence by
+                                    implementing it gradually, integrating with existing ystems, and starting with pilot
+                                    projects. This ensures minimal disruption while improving efficiency and
+                                    performance.</li>
+                            </ul>
+                        </div>
+                        <button class="read-more-btn" onclick="toggleContent(this)">Read More</button>
+                    </div>
+
+                </div>
+
+                <!-- Pagination & Navigation -->
+                <!-- <div class="swiper-pagination"></div> -->
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+
+
+        </div>
+    </section>
+
+
+
+
+    <!-- Swiper JS CDN -->
+
+
+
+    <!-- our-provide end -->
+
+    <!-- why-choose start -->
+    <section class="why-choose section-padding overflow-hidden" id="faq">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-6">
+                    <div class="why-choose__media-wrapper d-flex flex-column wow fadeInUp" data-wow-delay=".3s">
+
+                        <div class="why-choose__media">
+                            <img src="assets/img/whycho.jpg" alt="Why Choose Crescent Moon Consulting Services"
+                                class="img-fluid">
+                        </div>
+
+
+
+                        <!-- <div class="video_btn">
+                            <div class="theme-btn-wrapper">
+                                <a href="https://www.youtube.com/watch?v=9xwazD5SyVg" class="popup-video" data-effect="mfp-move-from-top"><i class="far fa-play"></i></a>
+                            </div>
+                        </div> -->
+
+                    </div>
+                </div>
+
+                <div class="col-xl-6">
+                    <div class="why-choose__content mt-lg-60 mt-md-50 mt-sm-40 mt-xs-35 wow fadeInUp"
+                        data-wow-delay=".5s">
+                        <div class="why-choose__text mb-40 mb-md-35 mb-sm-30 mb-xs-30">
+                            <span
+                                class="sub-title d-block fw-500 color-yellow text-uppercase mb-sm-10 mb-xs-5 mb-md-15 mb-lg-20 mb-25"><img
+                                    src="assets/img/team-details/badge-line-yellow.svg" class="img-fluid mr-10" alt="">
+                                Why choose us</span>
+                            <h2 class="title color-pd_black">Why Choose Crescent Moon Consulting Services?</h2>
+
+                            <div class="description font-la mt-20 mt-sm-15 mt-xs-10">
+                                <p>At Crescent Moon Consulting Services, we provide expert guidance in business
+                                    strategy, cybersecurity, and data analytics to help your organization thrive in a
+                                    competitive landscape.</p>
+                            </div>
+                        </div>
+
+
+                        <div class="faq faq_2 mt-40">
+                            <div class="accordion" id="accordionExample">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingOne">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapseOne" aria-expanded="true"
+                                            aria-controls="collapseOne">01. How can Crescent Moon Consulting help my
+                                            business?</button>
+                                    </h2>
+                                    <div id="collapseOne" class="accordion-collapse collapse show"
+                                        aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">We provide expert consulting in business strategy,
+                                            cybersecurity, and data analytics to help you make informed decisions and
+                                            stay ahead of the competition.</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingTwo">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapseTwo" aria-expanded="false"
+                                            aria-controls="collapseTwo">02. What industries do you specialize
+                                            in?</button>
+                                    </h2>
+                                    <div id="collapseTwo" class="accordion-collapse collapse"
+                                        aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">We work with businesses across various industries,
+                                            including finance, healthcare, technology, and retail, providing customized
+                                            solutions to meet their unique needs.</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingThree">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapseThree" aria-expanded="false"
+                                            aria-controls="collapseThree">03. How do you ensure data security and
+                                            compliance?</button>
+                                    </h2>
+                                    <div id="collapseThree" class="accordion-collapse collapse"
+                                        aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">Our cybersecurity experts implement the latest
+                                            security protocols and compliance measures to safeguard your sensitive
+                                            information against cyber threats.</div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="career-opportunity" id="career">
+
+        <div class="career-container">
+
+            <div class="career-left">
+                <span
+                    class="sub-title d-block fw-500 color-yellow text-uppercase mb-sm-10 mb-xs-5 mb-md-15 mb-lg-20 mb-25"><img
+                        src="assets/img/team-details/badge-line-yellow.svg" class="img-fluid mr-10" alt="">Career</span>
+                <h2>ð Sales Executive Wanted!</h2>
+                <p>Weâre looking for Sales Executive with <strong>2 years of experience and 2 persons</strong>.</p>
+                <h2>ð Software Developers Wanted!</h2>
+                <p>Weâre looking for Software developers with <strong>2 years of experience</strong>.</p>
+
+                <div class="skills-box">
+                    <h4>Required Skills:</h4>
+                    <ul class="career-features">
+                        <li><i class="fas fa-code"></i> Java</li>
+                        <li><i class="fas fa-code"></i> Python</li>
+                        <li><i class="fas fa-laptop-code"></i> CSS</li>
+                        <li><i class="fas fa-laptop-code"></i> HTML</li>
+                        <li><i class="fas fa-mobile-alt"></i> Android</li>
+                        <li><i class="fas fa-mobile"></i> iOS</li>
+                    </ul>
+                </div>
+
+                <!--<p class="career-cert">ð <strong>Certification is an added advantage.</strong></p>-->
+                <a href="mailto:ravindran.p@crescentmoon.ai" class="apply-now-btn">
+                    <i class="fas fa-paper-plane"></i> Mail Your Resume
+                </a>
+
+            </div>
+
+            <div class="career-right">
+                <img src="assets/img/carrier.jpg" alt="Join Our Team" />
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="work-process pb-xs-80 pt-xs-80 pt-sm-100 pb-sm-100 pt-md-100 pb-md-100  pb-100 overflow-hidden">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="pricing__content mb-60 mb-sm-40 mb-xs-30 text-center wow fadeInUp" data-wow-delay=".3s">
+                        <span
+                            class="sub-title d-block fw-500 color-yellow text-uppercase mb-sm-10 mb-xs-5 mb-md-15 mb-lg-20 mb-25"><img
+                                src="assets/img/team-details/badge-line-yellow.svg" class="img-fluid mr-10" alt=""> Our
+                            Work Process</span>
+                        <h2 class="title color-d_black">How Crescent Moon Consulting Works</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-minus-30">
+                <div class="col-xl-3 col-lg-4 col-sm-6">
+                    <div class="work-process__item mb-70 text-center wow fadeInUp" data-wow-delay=".3s">
+                        <div class="icon mx-auto">
+                            <i class="icon-research"></i>
+                        </div>
+
+                        <div class="text">
+                            <h6 class="title color-secondary mb-15 mb-sm-10 mb-xs-5">Understanding Your Needs</h6>
+
+                            <div class="description font-la">
+                                <p>We begin by analyzing your business goals, challenges, and opportunities.</p>
+                            </div>
+                        </div>
+
+                        <button class="theme-btn btn-black text-uppercase">Step - 1</button>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-sm-6">
+                    <div class="work-process__item mb-70 text-center wow fadeInUp" data-wow-delay=".5s">
+                        <div class="icon mx-auto">
+                            <i class="icon-worker-1"></i>
+                        </div>
+
+                        <div class="text">
+                            <h6 class="title color-secondary mb-15 mb-sm-10 mb-xs-5">Strategic Planning</h6>
+
+                            <div class="description font-la">
+                                <p>Our experts develop a tailored strategy to address your business needs effectively.
+                                </p>
+                            </div>
+                        </div>
+
+                        <button class="theme-btn btn-black text-uppercase">Step-2</button>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-sm-6">
+                    <div class="work-process__item mb-70 text-center wow fadeInUp" data-wow-delay=".7s">
+                        <div class="icon mx-auto">
+                            <i class="icon-outline"></i>
+                        </div>
+
+                        <div class="text">
+                            <h6 class="title color-secondary mb-15 mb-sm-10 mb-xs-5">Implementation & Execution</h6>
+
+                            <div class="description font-la">
+                                <p>We apply cutting-edge solutions to optimize business performance and security.</p>
+                            </div>
+                        </div>
+
+                        <button class="theme-btn btn-black text-uppercase">Step - 3</button>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-sm-6">
+                    <div class="work-process__item mb-70 text-center wow fadeInUp" data-wow-delay=".9s">
+                        <div class="icon mx-auto">
+                            <i class="icon-target-2"></i>
+                        </div>
+
+                        <div class="text">
+                            <h6 class="title color-secondary mb-15 mb-sm-10 mb-xs-5">Achieving Success</h6>
+
+                            <div class="description font-la">
+                                <p>We ensure sustained growth and efficiency through continuous support and
+                                    optimization.</p>
+                            </div>
+                        </div>
+
+                        <button class="theme-btn btn-black text-uppercase">Step - 4</button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="can-help-overly-home overflow-hidden">
+        <div class="can-help-overly">
+            <div class="container"></div>
+        </div>
+        <!-- can-help start -->
+        <section
+            class="can-help can-help-home-1 pb-xs-80 pt-xs-80 pt-sm-100 pb-sm-100 pt-md-100 pb-md-100 pt-120 pb-120 overflow-hidden"
+            id="contact">
+            <div class="can-help-background" style="background-image: url(assets/img/helpbg.jpg)"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-7">
+                        <div class="can-help__content  mb-sm-40 mb-xs-40 mb-md-45 mb-lg-50 wow fadeInUp"
+                            data-wow-delay=".3s">
+                            <h2 class="title color-white mb-sm-15 mb-xs-10 mb-20">Experience The Evolution Of Your
+                                Business</h2>
+
+                            <div class="description font-la mb-md-25 mb-sm-25 mb-xs-20 mb-lg-30 mb-40 color-white">
+                                <p>Join us in elevating your business with secure, efficient, and innovative technology
+                                    solutions. Contact us today to explore how Crescent Moon Consulting Services can
+                                    help you achieve your goals.</p>
+                            </div>
+
+                            <div class="can-help__content-btn-group d-flex flex-column flex-sm-row">
+                                <a href="tel:+91 7397178223"
+                                    class="theme-btn d-flex flex-column flex-md-row align-items-md-center">
+                                    <div class="icon color-red">
+                                        <i class="icon-call"></i>
+                                        <!-- <img src="assets/img/icon/phone-1.svg" alt=""> -->
+                                    </div>
+                                    <div class="text">
+                                        <!--<span class="font-la mb-10 d-block fw-500 color-white">Call Us Everyday</span>-->
+                                        <h5 class="fw-500 color-white">+91 7397178223</h5>
+                                    </div>
+                                </a>
+
+                                <a href="mailto:ravindran.p@crescentmoon.ai"
+                                    class="theme-btn d-flex flex-column flex-md-row align-items-md-center">
+                                    <div class="icon color-red">
+                                        <i class="icon-email-1"></i>
+                                        <!-- <img src="assets/img/icon/phone-1.svg" alt=""> -->
+                                    </div>
+                                    <div class="text">
+                                        <!--<span class="font-la mb-10 d-block fw-500 color-white">Email Drop Us</span>-->
+                                        <h5 class="fw-500 color-white"> ravindran.p@crescentmoon.ai</h5>
+
+
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-5">
+                        <div class="contact-form pt-md-30 pt-sm-25 pt-xs-20 pb-md-40 pb-sm-35 pb-xs-30 pt-xl-30 pb-xl-50 pt-45 pr-xl-50 pl-md-40 pl-sm-30 pl-xs-25 pr-md-40 pr-sm-30 pr-xs-25 pl-xl-50 pr-85 pb-60 pl-85 wow fadeInUp"
+                            data-wow-delay=".5s">
+                            <div class="contact-form__header mb-sm-35 mb-xs-30 mb-40">
+                                <h6 class="sub-title fw-500 color-yellow text-uppercase mb-15">
+                                    <img src="assets/img/team-details/badge-line-yellow.svg" class="img-fluid mr-10"
+                                        alt=""> Get In Touch
+                                </h6>
+                                <h3 class="title color-d_black">Letâs Connect!</h3> <!-- Changed Title -->
+                            </div>
+
+                            <form id="contactForm">
+                                <div class="single-personal-info">
+                                    <input type="text" name="user_name" id="name" placeholder="Your Name">
+                                </div>
+                                <div class="single-personal-info">
+                                    <input type="email" name="user_email" id="email" placeholder="Your e-mail">
+                                </div>
+                                <div class="single-personal-info">
+                                    <input type="text" name="subject" id="subject" placeholder="Subject">
+                                </div>
+                                <div class="single-personal-info">
+                                    <textarea name="message" id="message" placeholder="Your Message"></textarea>
+                                </div>
+                                <button type="submit" class="theme-btn btn-yellow">
+                                    Submit
+                                </button>
+                            </form>
+
+                            <script>
+                                function validateForm(data) {
+                                    if (!data.user_name || !data.user_email || !data.subject || !data.message) {
+                                        alert("Please fill out all fields.");
+                                        return false;
+                                    }
+
+                                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                                    if (!emailRegex.test(data.user_email)) {
+                                        alert("Please enter a valid email address.");
+                                        return false;
+                                    }
+
+                                    return true;
+                                }
+
+                                document.getElementById("contactForm").addEventListener("submit", function (e) {
+                                    e.preventDefault();
+
+                                    const formData = {
+                                        user_name: document.getElementById("name").value.trim(),
+                                        user_email: document.getElementById("email").value.trim(),
+                                        subject: document.getElementById("subject").value.trim(),
+                                        message: document.getElementById("message").value.trim()
+                                    };
+
+                                    if (!validateForm(formData)) return;
+
+                                    const xhr = new XMLHttpRequest();
+                                    xhr.open("POST", "send_mail.php", true);
+                                    xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+
+                                    const data = Object.entries(formData)
+                                        .map(([key, val]) => `${encodeURIComponent(key)}=${encodeURIComponent(val)}`)
+                                        .join("&");
+
+                                    xhr.onload = function () {
+                                        if (xhr.status === 200 && xhr.responseText.trim() === "1") {
+                                            alert("Message sent successfully!");
+                                            location.reload(); // reload the page
+                                        } else {
+                                            alert("Failed to send message. Please try again.");
+                                        }
+                                    };
+
+                                    xhr.send(data);
+                                });
+                            </script>
+
+                        </div>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="footer-1 footer-2 overflow-hidden" style="background-image: url(assets/img/busineefoo.jpg);">
+
+
+            <div class="footer-top mb-xs-25 mb-sm-30 mb-md-35 mb-lg-40 mb-50 overflow-hidden">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="single-footer-wid site_info_box">
+                                <a href="index.html" class="d-block mb-20">
+                                    <img src="assets/img/crecent_final_lg.jpg" alt="logo" class="imgs">
+                                </a>
+
+                                <div class="description font-la color-white">
+                                    <!-- <p>Crescent Moon Consulting delivers expert solutions to help businesses overcome challenges and achieve sustainable growth with tailored strategies.</p> -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--<div class="col-lg-6">-->
+                        <!--    <div class="single-footer-wid newsletter_widget">-->
+                        <!--        <h6 class="title d-flex align-items-center color-white mb-30"><img src="assets/img/icon/notification-2.svg" alt=""> keep up to date - get updates with latest topics.</h6>-->
+
+                        <!--        <div class="newsletter_box">-->
+                        <!--            <form action="#">-->
+                        <!--                <input type="email" placeholder="Enter your email address" required>-->
+                        <!--                <button class="theme-btn btn-yellow" type="submit">Subscribe Now <i class="fab fa-telegram-plane"></i></button>-->
+                        <!--            </form>-->
+                        <!--        </div>-->
+                        <!--    </div>-->
+                        <!--</div>-->
+
+
+                    </div>
+
+
+
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="row justify-content-between">
+                    <div class="col-md-6 col-xl-3">
+                        <div class="single-footer-wid contact_widget">
+                            <h4 class="wid-title mb-30 color-white">Business Hours</h4>
+
+                            <div class="contact-wrapper pt-30 pr-30 pb-30 pl-30">
+                                <div class="wid-contact pb-30 mb-25">
+                                    <ul>
+                                        <li>
+                                            <div class="icon">
+                                                <i class="far fa-clock"></i>
+                                            </div>
+
+                                            <div class="contact-info font-la color-white">
+                                                <p>Mon - Sat / 9.30 AM to 6.30 PM</p>
+                                            </div>
+                                        </li>
+
+
+
+                                        <li>
+                                            <!-- <div class="icon">
+                                            <i class="far fa-clock"></i>
+                                        </div>
+
+                                        <div class="contact-info font-la color-white">
+                                            <p>Sunday Close</p>
+                                        </div> -->
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="social-profile">
+                                    <ul>
+                                        <li><a href="https://www.facebook.com/profile.php?id=61575019587006"
+                                                target="blank"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="https://x.com/crescent352573" target="blank"><i
+                                                    class="fa-brands fa-x-twitter"></i></a></li> <!-- Updated X icon -->
+                                        <li><a href="https://www.instagram.com/crescent_moon_consulting/?igsh=YjRnOWZ4ODh3aGs5#"
+                                                target="blank"><i class="fab fa-instagram"></i></a></li>
+                                        <li><a href="https://www.linkedin.com/in/crescent-moon-47a47135a/"
+                                                target="blank"><i class="fab fa-linkedin-in"></i></a></li>
+                                    </ul>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.col-lg-3 - single-footer-wid -->
+
+                    <div class="col-md-6 col-xl-2">
+                        <div class="single-footer-wid pl-xl-10 pl-50">
+                            <h4 class="wid-title mb-30 color-white">Quick Link</h4>
+
+                            <ul>
+                                <li><a href="#about">About Us </a></li>
+                                <li><a href="#services">Services</a></li>
+
+                                <li><a href="#faq">FAQ's</a></li>
+                                <li>
+                                    <a href="#career">Career</a>
+                                </li>
+                                <li><a href="#contact">Contact Us</a></li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- /.col-lg-2 - single-footer-wid -->
+
+                    <div class="col-md-6 col-xl-4">
+                        <div class="single-footer-wid pl-xl-10 pl-50">
+                            <h4 class="wid-title mb-30 color-white">Services</h4>
+
+                            <ul>
+                                <li><a href="#services">Cyber Security & Risk Management </a></li>
+                                <li><a href="#services">Software Development & Integration </a></li>
+                                <!-- <li><a href="#services">IT Infrastructure & Network Solutions</a></li> -->
+                                <li><a href="#services">Data & Analytics</a></li>
+                                <!-- <li><a href="#services">IT Support & Managed Services</a></li> -->
+                                <li><a href="#services">Mobile Application Development</a></li>
+                                <li><a href="#services">Web Designing and Hosting</a></li>
+                                <li><a href="#services">Artificial Intelligence</a></li>
+
+
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- /.col-lg-4 - single-footer-wid -->
+
+                    <div class="col-md-6 col-xl-3">
+                        <div class="single-footer-wid">
+                            <h4 class="wid-title mb-30 color-white">Office Location</h4>
+
+
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d244.50809415281523!2d77.68359278508909!3d11.325243585200283!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba96f66ba042ccf%3A0x1e1a85cba7eda166!2sCrescent%20Moon%20Consulting%20Services!5e0!3m2!1sen!2sin!4v1744086643065!5m2!1sen!2sin"
+                                width="300" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                    <!-- /.col-lg-3 - single-footer-wid -->
+                </div>
+            </div>
+
+            <div class="footer-bottom overflow-hidden">
+                <div class="container">
+                    <div
+                        class="footer-bottom-content d-flex flex-column flex-md-row justify-content-between align-items-center">
+                        <div class="coppyright text-center text-md-start">
+                            Â© 2025 <a href="index.html">Crescent Moon Consulting Services</a> | All Rights Reserved
+
+                            <div class="footer-bottom-list last_no_bullet">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </footer>
+        <!-- footer end -->
+
+        <!--  ALl JS Plugins
+    ====================================== -->
+        <script src="assets/js/jquery.min.js"></script>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/jquery.easing.js"></script>
+        <script src="assets/js/slick.min.js"></script>
+        <script src="assets/js/scrollUp.min.js"></script>
+        <script src="assets/js/counterup.min.js"></script>
+        <script src="assets/js/jquery.sticky-kit.js"></script>
+        <script src="assets/js/magnific-popup.min.js"></script>
+        <script src="assets/js/jquery.easypiechart.min.js"></script>
+        <script src="assets/js/jquery.waypoints.min.js"></script>
+        <script src="assets/js/wow.min.js"></script>
+        <script src="assets/js/active.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <script>
+            var swiper = new Swiper(".services-slider", {
+                slidesPerView: 3,
+                spaceBetween: 30,
+                loop: true,
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+                breakpoints: {
+                    320: { slidesPerView: 1 },
+                    768: { slidesPerView: 2 },
+                    992: { slidesPerView: 3 }
+                }
+            });
+
+
+
+
+        </script>
+
+        <script>
+            function toggleContent(button) {
+                var content = button.previousElementSibling;
+                if (content.style.display === "none" || content.style.display === "") {
+                    content.style.display = "block";
+                    button.textContent = "Read Less";
+                } else {
+                    content.style.display = "none";
+                    button.textContent = "Read More";
+                }
+            }
+
+
+
+
+            var swiper = new Swiper('.services-slider', {
+                loop: true, // Infinite looping
+                autoplay: {
+                    delay: 2000, // 3 seconds per slide
+                    disableOnInteraction: false, // Keeps autoplay after user interacts
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                slidesPerView: 1,
+                spaceBetween: 30,
+                breakpoints: {
+                    768: {
+                        slidesPerView: 2
+                    },
+                    1024: {
+                        slidesPerView: 3
+                    }
+                }
+            });
+
+
+        </script>
+</body>
+
+</html>
